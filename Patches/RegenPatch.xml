@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/HediffDef[defName="RegenHealingFactor"]</xpath>
+        <order>Append</order>
+        <value>
+            <comps>
+                <li Class="HediffCompProperties_Disappears">
+                    <disappearsAfterTicks>15000</disappearsAfterTicks>
+                    <showRemainingTime>true</showRemainingTime>
+                </li>
+            </comps>
+        </value>
+    </Operation>
+</Patch>

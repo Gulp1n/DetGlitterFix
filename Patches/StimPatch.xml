@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/HediffDef[defName="GlitterStimpackHediff"]</xpath>
+        <order>Append</order>
+        <value>
+            <hediffGivers>
+                <li Class="HediffGiver_Random">
+                    <hediff>RegenHealingFactor</hediff>
+                </li>
+            </hediffGivers>
+        </value>
+    </Operation>
+</Patch>
