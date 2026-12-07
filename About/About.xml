@@ -4,13 +4,24 @@
     <packageId>gulp1n.DetGlitterFix</packageId>
     <name>DetGlitterFix</name>
     <author>gulp1n</author>
-    <description>fixes the glitter stim from Det's combat meds if you dont have anomaly</description>
+    <description>fixes the glitterworld stim from Det's combat meds if you dont have the anomaly dlc</description>
     <supportedVersions>
         <li>1.7</li>
     </supportedVersions>
     <modDependencies>
+        <li>
+            <packageId>doll.regencheathediff</packageId>
+        </li>
+        <li>
+            <packageId>det.battlemeds</packageId>
+        </li>
+    </modDependencies>
+    <loadAfter>
         <li>doll.regencheathediff</li>
         <li>det.battlemeds</li>
-    </modDependencies>
+    </loadAfter>
+    <incompatibleWith>
+        <li>Ludeon.RimWorld.Anomaly</li>
+    </incompatibleWith>
 
 </ModMetaData>
