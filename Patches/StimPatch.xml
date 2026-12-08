@@ -11,4 +11,28 @@
             </hediffGivers>
         </value>
     </Operation>
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="StimpackUltratech"]/ingestible/drugCategory</xpath>
+        <value>
+            <drugCategory>Medical</drugCategory>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="StimpackIndustrial"]/ingestible/drugCategory</xpath>
+        <value>
+            <drugCategory>Medical</drugCategory>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HerbalPowder"]/ingestible/drugCategory</xpath>
+        <value>
+            <drugCategory>Medical</drugCategory>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DV_AdrenalineShot"]/ingestible/drugCategory</xpath>
+        <value>
+            <drugCategory>Medical</drugCategory>
+        </value>
+    </Operation>
 </Patch>
