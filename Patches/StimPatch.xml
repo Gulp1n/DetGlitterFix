@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
+<!--    simple regen effect-->
     <Operation Class="PatchOperationAdd">
         <xpath>Defs/HediffDef[defName="GlitterStimpackHediff"]</xpath>
         <order>Append</order>
@@ -11,9 +12,29 @@
             </hediffGivers>
         </value>
     </Operation>
+    
+<!--    remove anomaly and add my own effect (WIP)-->
     <Operation Class="PatchOperationRemove">
         <xpath>Defs/HediffDef[defName="GlitterStimpackHediff"]/stages/li/regeneration</xpath>
     </Operation>
+    <Operation Class="PatchOperationReplace">
+        <xpath>
+            Defs/HediffDef[defName="GlitterStimpackHediff"]/hediffClass
+        </xpath>
+        <value>
+            <hediffClass>DetGlitterFix.RegenHediff</hediffClass>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>Defs/HediffDef[defName="GlitterStimpackHediff"]</xpath>
+        <value>
+            <li Class="DetGlitterFix.RegenProperties">
+                <RegenRate>1</RegenRate>
+            </li>
+        </value>
+    </Operation>
+    
+<!--    change drug class to medical-->
     <Operation Class="PatchOperationReplace">
         <xpath>Defs/ThingDef[defName="StimpackUltratech"]/ingestible/drugCategory</xpath>
         <value>

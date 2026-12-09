@@ -1,0 +1,9 @@
+/home/gulp1n/.local/share/Steam/steamapps/common/RimWorld/Mods/DetGlitterFix/Assemblies/DetGlitterFix.dll
+/home/gulp1n/.local/share/Steam/steamapps/common/RimWorld/Mods/DetGlitterFix/Source/obj/Debug/DetGlitterFix.csproj.AssemblyReference.cache
+/home/gulp1n/.local/share/Steam/steamapps/common/RimWorld/Mods/DetGlitterFix/Source/obj/Debug/DetGlitterFix.GeneratedMSBuildEditorConfig.editorconfig
+/home/gulp1n/.local/share/Steam/steamapps/common/RimWorld/Mods/DetGlitterFix/Source/obj/Debug/DetGlitterFix.AssemblyInfoInputs.cache
+/home/gulp1n/.local/share/Steam/steamapps/common/RimWorld/Mods/DetGlitterFix/Source/obj/Debug/DetGlitterFix.AssemblyInfo.cs
+/home/gulp1n/.local/share/Steam/steamapps/common/RimWorld/Mods/DetGlitterFix/Source/obj/Debug/DetGlitterFix.csproj.CoreCompileInputs.cache
+/home/gulp1n/.local/share/Steam/steamapps/common/RimWorld/Mods/DetGlitterFix/Source/obj/Debug/DetGlitterFix.sourcelink.json
+/home/gulp1n/.local/share/Steam/steamapps/common/RimWorld/Mods/DetGlitterFix/Source/obj/Debug/DetGlitterFix.dll
+/home/gulp1n/.local/share/Steam/steamapps/common/RimWorld/Mods/DetGlitterFix/Source/obj/Debug/refint/DetGlitterFix.dll
