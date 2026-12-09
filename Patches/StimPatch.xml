@@ -11,6 +11,9 @@
             </hediffGivers>
         </value>
     </Operation>
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/HediffDef[defName="GlitterStimpackHediff"]/stages/li/regeneration</xpath>
+    </Operation>
     <Operation Class="PatchOperationReplace">
         <xpath>Defs/ThingDef[defName="StimpackUltratech"]/ingestible/drugCategory</xpath>
         <value>

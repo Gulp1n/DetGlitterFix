@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DetGlitterFix")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b9abe62dfec5322cdc17240b2ae7aa45c7823c7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c67014d6eca4a197baa543118253e149273e1da1")]
 [assembly: System.Reflection.AssemblyProductAttribute("DetGlitterFix")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DetGlitterFix")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

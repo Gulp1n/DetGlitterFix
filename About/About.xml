@@ -11,17 +11,18 @@
     <modDependencies>
         <li>
             <packageId>doll.regencheathediff</packageId>
+            <displayName>Simple Regen Hediff</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2888528195</steamWorkshopUrl>
         </li>
         <li>
             <packageId>det.battlemeds</packageId>
+            <displayName>Det's Battle Meds</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2900636604</steamWorkshopUrl>
         </li>
     </modDependencies>
     <loadAfter>
         <li>doll.regencheathediff</li>
         <li>det.battlemeds</li>
     </loadAfter>
-    <incompatibleWith>
-        <li>Ludeon.RimWorld.Anomaly</li>
-    </incompatibleWith>
 
 </ModMetaData>
