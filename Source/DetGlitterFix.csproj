@@ -26,4 +26,8 @@
       </Reference>
     </ItemGroup>
 
+    <ItemGroup>
+      <PackageReference Include="Lib.Harmony.Ref" Version="3.0.0-rc.11" />
+    </ItemGroup>
+
 </Project>

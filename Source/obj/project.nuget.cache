@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "CT3E89KrkFs=",
+  "dgSpecHash": "AhLuS6wkmKU=",
   "success": true,
   "projectFilePath": "/home/gulp1n/.steam/steam/steamapps/common/RimWorld/Mods/DetGlitterFix/Source/DetGlitterFix.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/home/gulp1n/.nuget/packages/lib.harmony.ref/3.0.0-rc.11/lib.harmony.ref.3.0.0-rc.11.nupkg.sha512"
+  ],
   "logs": []
 }

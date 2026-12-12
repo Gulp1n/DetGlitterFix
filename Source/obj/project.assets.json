@@ -1,11 +1,39 @@
 {
   "version": 4,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "Lib.Harmony.Ref/3.0.0-rc.11": {
+        "type": "package",
+        "compile": {
+          "ref/netstandard2.0/0Harmony.dll": {
+            "related": ".xml"
+          }
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "Lib.Harmony.Ref/3.0.0-rc.11": {
+      "sha512": "EghfDLT0rJy6MSEoYvlQM7sYpnkdS0Hfhi3WUBUjuvkXmltFRpgRctM3Vj7qiKwyOezIKN2RtRQidIqpMf3dtA==",
+      "type": "package",
+      "path": "lib.harmony.ref/3.0.0-rc.11",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "HarmonyLogo.png",
+        "LICENSE",
+        "README.md",
+        "lib.harmony.ref.3.0.0-rc.11.nupkg.sha512",
+        "lib.harmony.ref.nuspec",
+        "ref/netstandard2.0/0Harmony.dll",
+        "ref/netstandard2.0/0Harmony.xml"
+      ]
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "Lib.Harmony.Ref >= 3.0.0-rc.11"
+    ]
   },
   "packageFolders": {
     "/home/gulp1n/.nuget/packages/": {}
@@ -51,6 +79,12 @@
       "net10.0": {
         "framework": "net10.0",
         "targetAlias": "net10.0",
+        "dependencies": {
+          "Lib.Harmony.Ref": {
+            "target": "Package",
+            "version": "[3.0.0-rc.11, )"
+          }
+        },
         "imports": [
           "net461",
           "net462",

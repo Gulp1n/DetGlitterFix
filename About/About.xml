@@ -2,26 +2,26 @@
 <ModMetaData>
 
     <packageId>gulp1n.DetGlitterFix</packageId>
-    <name>DetGlitterFix</name>
+    <name>Det Glitter Fix</name>
     <author>gulp1n</author>
-    <description>fixes the glitterworld stim from Det's combat meds if you dont have the anomaly dlc</description>
+    <description>fixes the glitterworld stim from Det's combat meds if you don't have the anomaly dlc</description>
     <supportedVersions>
         <li>1.7</li>
     </supportedVersions>
     <modDependencies>
         <li>
-            <packageId>doll.regencheathediff</packageId>
-            <displayName>Simple Regen Hediff</displayName>
-            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2888528195</steamWorkshopUrl>
-        </li>
-        <li>
             <packageId>det.battlemeds</packageId>
             <displayName>Det's Battle Meds</displayName>
-            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2900636604</steamWorkshopUrl>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2900636604</steamWorkshopUrl>
+        </li>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
         </li>
     </modDependencies>
     <loadAfter>
-        <li>doll.regencheathediff</li>
+        <li>brrainz.harmony</li>
         <li>det.battlemeds</li>
     </loadAfter>
 
