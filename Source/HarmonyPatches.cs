@@ -3,6 +3,7 @@ using System.Reflection.Emit;
 using Verse;
 using HarmonyLib;
 // ReSharper disable InconsistentNaming
+// ReSharper disable UnusedType.Global
 
 namespace DetGlitterFix;
 
